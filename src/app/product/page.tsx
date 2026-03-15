@@ -88,6 +88,111 @@ export default function ProductPage() {
         </div>
       </section>
 
+      {/* Before / After — ASGUARD comparison */}
+      <section className="relative section-gap">
+        <div className="absolute inset-0 glow-subtle" />
+        <div className="relative mx-auto max-w-[1400px] px-6 lg:px-10">
+          <FadeIn>
+            <h2 className="mb-4 text-center text-3xl font-bold tracking-tight md:text-4xl">
+              {t(locale, "Before & after ASGUARD", "ASGUARD導入前後")}
+            </h2>
+            <p className="mx-auto mb-14 max-w-2xl text-center text-[16px] leading-relaxed text-gray-400">
+              {t(
+                locale,
+                "See how ASGUARD transforms your AI agent security posture.",
+                "ASGUARDがAIエージェントのセキュリティ体制をどう変えるかをご覧ください。"
+              )}
+            </p>
+          </FadeIn>
+
+          <div className="grid gap-6 lg:grid-cols-3">
+            {[
+              {
+                threat: t(locale, "Prompt Injection", "プロンプトインジェクション"),
+                without: t(
+                  locale,
+                  "Hidden instructions override your agent's system prompt. Attackers exfiltrate data, bypass safety rules, and execute arbitrary commands.",
+                  "隠し指示がエージェントのシステムプロンプトを上書き。攻撃者がデータを漏洩させ、安全ルールを迂回し、任意のコマンドを実行。"
+                ),
+                with: t(
+                  locale,
+                  "Injection patterns detected and neutralized in real-time. Only clean, validated inputs reach your agent. Zero false negatives.",
+                  "インジェクションパターンをリアルタイムで検出・無効化。検証済みの安全な入力のみがエージェントに到達。誤検知ゼロ。"
+                ),
+              },
+              {
+                threat: t(locale, "Data Exfiltration", "データ漏洩"),
+                without: t(
+                  locale,
+                  "Agent responses leak API keys, customer PII, financial records, and internal documents to unauthorized parties.",
+                  "エージェントの応答がAPIキー、顧客個人情報、財務記録、内部文書を不正な第三者に漏洩。"
+                ),
+                with: t(
+                  locale,
+                  "Sensitive data patterns automatically blocked before leaving your system. Complete audit trail of every blocked attempt.",
+                  "機密データパターンをシステム外に出る前に自動ブロック。すべてのブロック試行の完全な監査証跡。"
+                ),
+              },
+              {
+                threat: t(locale, "Agent Hijacking", "エージェントハイジャック"),
+                without: t(
+                  locale,
+                  "Compromised agents send emails, modify databases, call external APIs, and escalate privileges — undetected by traditional monitoring.",
+                  "侵害されたエージェントがメール送信、DB改変、外部API呼び出し、権限昇格を実行 — 従来の監視では検出不可。"
+                ),
+                with: t(
+                  locale,
+                  "Behavioral anomalies flagged instantly. Unauthorized actions blocked. Every incident logged with full context for forensics.",
+                  "行動異常を即座に検出。不正な操作をブロック。すべてのインシデントをフォレンジック用の完全なコンテキストと共に記録。"
+                ),
+              },
+            ].map((item, i) => (
+              <FadeIn key={item.threat} delay={i * 0.1}>
+                <div className="relative h-full rounded-2xl border border-border bg-surface p-7">
+                  <GlowingEffect spread={40} glow disabled={false} proximity={64} inactiveZone={0.01} borderWidth={2} />
+
+                  <h3 className="mb-5 text-lg font-bold text-white">{item.threat}</h3>
+
+                  <div className="space-y-3">
+                    {/* Without */}
+                    <div className="rounded-lg border border-red-500/20 bg-red-500/5 p-4">
+                      <div className="mb-2 flex items-center gap-2">
+                        <span className="h-1.5 w-1.5 rounded-full bg-red-500" />
+                        <span className="text-[11px] font-semibold uppercase tracking-wider text-red-400">
+                          {t(locale, "Without ASGUARD", "ASGUARDなし")}
+                        </span>
+                      </div>
+                      <p className="text-[12px] leading-relaxed text-gray-400">{item.without}</p>
+                    </div>
+
+                    {/* Arrow */}
+                    <div className="flex justify-center">
+                      <div className="flex items-center gap-2 text-[11px] font-semibold text-accent">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                          <path d="M12 5v14M5 12l7 7 7-7" />
+                        </svg>
+                        ASGUARD
+                      </div>
+                    </div>
+
+                    {/* With */}
+                    <div className="rounded-lg border border-green-500/20 bg-green-500/5 p-4">
+                      <div className="mb-2 flex items-center gap-2">
+                        <span className="h-1.5 w-1.5 rounded-full bg-green-500" />
+                        <span className="text-[11px] font-semibold uppercase tracking-wider text-green-400">
+                          {t(locale, "With ASGUARD", "ASGUARDあり")}
+                        </span>
+                      </div>
+                      <p className="text-[12px] leading-relaxed text-gray-400">{item.with}</p>
+                    </div>
+                  </div>
+                </div>
+              </FadeIn>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <Capabilities />
       <Stats />
       <HowItWorks />

@@ -35,7 +35,9 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${inter.variable} ${geistMono.variable} antialiased`}>
-        <Providers>{children}</Providers>
+        <div className="mx-auto max-w-[1600px] border-x border-border">
+          <Providers>{children}</Providers>
+        </div>
       </body>
     </html>
   );

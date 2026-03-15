@@ -17,7 +17,7 @@ export default function Navbar() {
 
   const navLinks = [
     { href: "/product", label: t(locale, "Product", "プロダクト") },
-    { href: "/solutions", label: t(locale, "Solutions", "ソリューション") },
+    { href: "/solutions", label: t(locale, "News", "ニュース") },
     { href: "/pricing", label: t(locale, "Pricing", "料金") },
   ];
 
@@ -29,7 +29,7 @@ export default function Navbar() {
           : "bg-transparent"
       }`}
     >
-      <div className="mx-auto flex max-w-[1400px] items-center justify-between px-6 py-4 lg:px-10">
+      <div className="mx-auto flex max-w-[1400px] items-center justify-between px-8 py-4 lg:px-16">
         <Link href="/" className="flex items-center gap-2">
           <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
             <path d="M16 3L4 28h4.5l2.5-6h10l2.5 6H28L16 3zm0 8.5L20 22h-8l4-10.5z" fill="#7c3aed" />

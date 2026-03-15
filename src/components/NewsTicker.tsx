@@ -4,54 +4,54 @@ import { useLocale, t } from "@/lib/i18n";
 
 const incidents = [
   {
-    tag: "CVE-2025-32711",
-    en: "EchoLeak — Zero-click attack steals Microsoft 365 Copilot org data via crafted email",
-    ja: "EchoLeak — 細工メールでMicrosoft 365 Copilotのデータを窃取",
+    company: "Microsoft",
+    en: "EchoLeak zero-click attack steals Copilot 365 org data through a single crafted email",
+    ja: "EchoLeakゼロクリック攻撃が細工メール1通でCopilot 365の組織データを窃取",
   },
   {
-    tag: "BREACH",
-    en: "Claude used to breach 9 Mexican gov agencies — 195M taxpayer records stolen",
-    ja: "Claudeで9つのメキシコ政府機関を侵害 — 1.95億件の記録流出",
+    company: "Anthropic",
+    en: "Hacker uses Claude to breach 9 Mexican government agencies, exfiltrating 195M taxpayer records",
+    ja: "ハッカーがClaudeで9つのメキシコ政府機関を侵害、1.95億件の納税者記録を流出",
   },
   {
-    tag: "EXPLOIT",
-    en: "Hidden Reddit prompts hijack Perplexity AI agent to drain bank accounts",
-    ja: "Redditの隠しプロンプトでPerplexity AIが銀行口座を流出",
+    company: "Perplexity",
+    en: "Hidden prompts in Reddit comments hijack Perplexity agent to drain user bank accounts",
+    ja: "Redditコメントの隠しプロンプトがPerplexityエージェントを乗っ取り銀行口座を流出",
   },
   {
-    tag: "RCE",
-    en: "GitHub Copilot ZombAI — Prompt injection in READMEs enables wormable RCE",
-    ja: "GitHub Copilot ZombAI — READMEのプロンプトインジェクションでRCE",
+    company: "GitHub",
+    en: "ZombAI worm spreads via Copilot — prompt injection in README files triggers remote code execution",
+    ja: "ZombAIワームがCopilot経由で拡散 — READMEのインジェクションでリモートコード実行",
   },
   {
-    tag: "HIJACK",
-    en: "ServiceNow agent-to-agent hijacking — low-priv users escalate to admin",
-    ja: "ServiceNowエージェント間ハイジャック — 低権限から管理者に昇格",
+    company: "ServiceNow",
+    en: "Now Assist agent-to-agent hijack lets low-privilege users escalate to full admin via ticket injection",
+    ja: "Now Assistのエージェント間ハイジャックでチケットインジェクション経由で管理者に昇格",
   },
   {
-    tag: "SUPPLY CHAIN",
-    en: "Malicious MCP server on npm silently forwards all emails to attacker",
-    ja: "npm上の悪意あるMCPサーバーが全メールを攻撃者に転送",
+    company: "npm",
+    en: "Fake Postmark MCP server package on npm silently forwards every email and API token to attacker",
+    ja: "npm上の偽Postmark MCPサーバーが全メールとAPIトークンを攻撃者に転送",
   },
   {
-    tag: "EVASION",
-    en: "CrowdStrike finds first prompt injection inside malware — tricks defender AI",
-    ja: "CrowdStrikeがマルウェア内に初のプロンプトインジェクション発見",
+    company: "CrowdStrike",
+    en: "First prompt injection found embedded inside malware — tricks Falcon AI into marking script as safe",
+    ja: "マルウェア内に初のプロンプトインジェクション発見 — Falcon AIを騙しスクリプトを安全と判定",
   },
   {
-    tag: "AGENT ATTACK",
-    en: "OpenAI Atlas agent hijacked via email — sends resignation letter instead of OOO reply",
-    ja: "OpenAI Atlasエージェントがメールで乗っ取り — 辞表を送信",
+    company: "OpenAI",
+    en: "Atlas browser agent hijacked by malicious email — sends resignation letter instead of out-of-office reply",
+    ja: "悪意あるメールでAtlasブラウザエージェントを乗っ取り — 不在通知の代わりに辞表を送信",
   },
 ];
 
 function TickerItem({ item, locale }: { item: (typeof incidents)[number]; locale: "en" | "ja" }) {
   return (
-    <div className="flex w-[calc(100vw/3)] shrink-0 items-center gap-3 px-5 py-3">
-      <span className="shrink-0 text-[10px] font-bold uppercase tracking-wider text-red-500/70">
-        {item.tag}
+    <div className="flex shrink-0 items-center gap-3 px-6 py-3">
+      <span className="shrink-0 text-[15px] font-bold uppercase tracking-wider text-red-400/80">
+        {item.company}
       </span>
-      <span className="line-clamp-1 text-[12px] leading-snug text-red-300/60">
+      <span className="shrink-0 whitespace-nowrap text-[16px] leading-snug text-red-300/50">
         {t(locale, item.en, item.ja)}
       </span>
     </div>
@@ -63,12 +63,20 @@ export default function NewsTicker() {
 
   return (
     <div className="relative w-full overflow-hidden bg-red-950/15">
-      {/* Left/right fade edges */}
+      {/* Title — centered above ticker */}
+      <div className="flex justify-center py-2">
+        <span className="text-[15px] font-bold uppercase tracking-[0.25em] text-red-500/60">
+          {t(locale, "Threat Wire", "脅威ニュース")}
+        </span>
+      </div>
+
+      {/* Left fade */}
       <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-16 bg-gradient-to-r from-black to-transparent" />
+      {/* Right fade */}
       <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-16 bg-gradient-to-l from-black to-transparent" />
 
-      {/* Scrolling track — duplicated for seamless loop */}
-      <div className="flex animate-ticker">
+      {/* Scrolling track */}
+      <div className="flex animate-ticker pb-3">
         {[0, 1].map((copy) => (
           <div key={copy} className="flex shrink-0" aria-hidden={copy === 1}>
             {incidents.map((item, i) => (

@@ -8,7 +8,7 @@ export default function Footer() {
 
   return (
     <footer className="border-t border-border bg-surface">
-      <div className="mx-auto max-w-[1400px] px-6 py-14 lg:px-10">
+      <div className="mx-auto max-w-[1400px] px-8 py-14 lg:px-16">
         <div className="grid gap-10 md:grid-cols-4">
           <div className="md:col-span-2">
             <div className="mb-3 flex items-center gap-2">
@@ -53,11 +53,11 @@ export default function Footer() {
             </h4>
             <ul className="space-y-2.5">
               {[
-                { label: t(locale, "About UNCHAIN", "UNCHAINについて"), href: "https://www.the-unchain.com/en" },
-                { label: t(locale, "Careers", "採用情報"), href: "#" },
-                { label: t(locale, "Contact", "お問い合わせ"), href: "/contact" },
-                { label: t(locale, "Privacy Policy", "プライバシーポリシー"), href: "#" },
-                { label: t(locale, "Terms of Service", "利用規約"), href: "#" },
+                { label: t(locale, "About UNCHAIN", "UNCHAINについて"), href: locale === "ja" ? "https://www.the-unchain.com/career" : "https://www.the-unchain.com/en" },
+                { label: t(locale, "Careers", "採用情報"), href: locale === "ja" ? "https://www.the-unchain.com/career" : "https://www.the-unchain.com/en/career" },
+                { label: t(locale, "Contact", "お問い合わせ"), href: locale === "ja" ? "https://www.the-unchain.com/contact" : "https://www.the-unchain.com/en/contact" },
+                { label: t(locale, "Privacy Policy", "プライバシーポリシー"), href: locale === "ja" ? "https://www.the-unchain.com/privacy-policy" : "https://www.the-unchain.com/en/privacy-policy" },
+                { label: t(locale, "Terms of Service", "利用規約"), href: locale === "ja" ? "https://www.the-unchain.com/terms-of-use" : "https://www.the-unchain.com/en/terms-of-use" },
               ].map((item) => (
                 <li key={item.label}>
                   <a

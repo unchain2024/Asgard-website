@@ -207,7 +207,7 @@ export default function Capabilities() {
   return (
     <section id="product" className="relative section-gap">
       <div className="absolute inset-0 glow-blue-teal" />
-      <div className="relative mx-auto max-w-[1400px] px-6 lg:px-10">
+      <div className="relative mx-auto max-w-[1400px] px-8 lg:px-16">
         <FadeIn>
           <h2 className="mb-12 text-center text-3xl font-bold tracking-tight md:text-4xl lg:text-[2.75rem]">
             {t(locale, "Layered defense across the AI agent lifecycle", "AIエージェントライフサイクル全体にわたる多層防御")}
@@ -215,20 +215,22 @@ export default function Capabilities() {
         </FadeIn>
 
         <FadeIn delay={0.1}>
-          <div className="mb-12 flex flex-wrap justify-center gap-2">
-            {tabs.map((tab) => (
-              <button
-                key={tab.id}
-                onClick={() => setActiveTab(tab.id)}
-                className={`rounded-full px-5 py-2.5 text-[13px] font-medium transition-all ${
-                  activeTab === tab.id
-                    ? "bg-accent text-white"
-                    : "bg-surface-elevated text-gray-400 hover:bg-gray-800 hover:text-white"
-                }`}
-              >
-                {tab.label}
-              </button>
-            ))}
+          <div className="mb-12 flex justify-center">
+            <div className="inline-flex flex-wrap items-center gap-1 rounded-full border border-border bg-surface p-1.5">
+              {tabs.map((tab) => (
+                <button
+                  key={tab.id}
+                  onClick={() => setActiveTab(tab.id)}
+                  className={`rounded-full px-5 py-2 text-[13px] font-medium transition-all ${
+                    activeTab === tab.id
+                      ? "bg-accent text-white shadow-[0_0_12px_rgba(124,58,237,0.3)]"
+                      : "text-gray-400 hover:text-white"
+                  }`}
+                >
+                  {tab.label}
+                </button>
+              ))}
+            </div>
           </div>
         </FadeIn>
 
