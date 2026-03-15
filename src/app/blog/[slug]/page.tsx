@@ -61,7 +61,7 @@ export default function BlogArticlePage() {
 
       {/* Article content */}
       <section className="relative pb-20">
-        <div className="relative mx-auto max-w-3xl px-6 lg:px-10">
+        <div className="relative mx-auto max-w-3xl px-9 lg:px-16">
           <FadeIn>
             <div className="-mt-16 relative">
               {/* Back link */}
@@ -122,7 +122,7 @@ export default function BlogArticlePage() {
                   href="/contact"
                   className="inline-block rounded-full bg-accent px-8 py-3 text-[14px] font-semibold text-white transition-all hover:bg-accent-hover hover:shadow-[0_0_30px_rgba(124,58,237,0.3)]"
                 >
-                  {t(locale, "Get a free security assessment", "無料セキュリティ評価を受ける")}
+                  {t(locale, "Get a security assessment", "セキュリティ評価を受ける")}
                 </a>
               </div>
 

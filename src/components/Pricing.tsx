@@ -25,7 +25,8 @@ export default function Pricing() {
         t(locale, "Executive summary", "エグゼクティブサマリー"),
       ],
       cta: t(locale, "Start with ASSESS", "ASSESSから始める"),
-      highlight: false,
+      highlight: true,
+      showCta: true,
     },
     {
       phase: "02",
@@ -45,8 +46,9 @@ export default function Pricing() {
         t(locale, "Automated incident response", "自動インシデント対応"),
         t(locale, "API & SDK access", "API & SDKアクセス"),
       ],
-      cta: t(locale, "Deploy Protection", "保護をデプロイ"),
-      highlight: true,
+      cta: t(locale, "Contact Sales", "営業に問い合わせ"),
+      highlight: false,
+      showCta: true,
     },
     {
       phase: "03",
@@ -69,13 +71,14 @@ export default function Pricing() {
       ],
       cta: t(locale, "Contact Sales", "営業に問い合わせ"),
       highlight: false,
+      showCta: true,
     },
   ];
 
   return (
     <section id="pricing" className="relative section-gap">
       <div className="absolute inset-0 glow-center" />
-      <div className="relative mx-auto max-w-[1400px] px-6 lg:px-10">
+      <div className="relative mx-auto max-w-[1400px] px-9 lg:px-16">
         <FadeIn>
           <h2 className="mb-4 text-center text-3xl font-bold tracking-tight md:text-4xl lg:text-[2.75rem]">
             {t(locale, "Start with visibility. Scale to full protection.", "可視化から始めて、完全な保護へスケール。")}
@@ -104,7 +107,7 @@ export default function Pricing() {
         <div className="grid gap-6 lg:grid-cols-3">
           {tiers.map((tier, i) => (
             <FadeIn key={tier.name} delay={i * 0.1}>
-              <div className={`relative h-full rounded-2xl border p-8 transition-all duration-300 ${
+              <div className={`relative h-full flex flex-col rounded-2xl border p-8 transition-all duration-300 ${
                 tier.highlight
                   ? "border-accent/40 bg-accent/5 shadow-[0_0_40px_rgba(124,58,237,0.1)]"
                   : "border-border bg-surface hover:border-gray-600"
@@ -119,21 +122,25 @@ export default function Pricing() {
                 <h3 className="mb-1 text-2xl font-bold text-white">{tier.name}</h3>
                 <p className={`mb-4 text-[14px] font-medium ${tier.highlight ? "text-accent" : "text-gray-400"}`}>{tier.tagline}</p>
                 <p className="mb-6 text-[14px] leading-relaxed text-gray-400">{tier.description}</p>
-                <ul className="mb-8 space-y-2.5">
-                  {tier.features.map((f) => (
-                    <li key={f} className="flex items-start gap-2.5 text-[14px] text-gray-300">
-                      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" className={`mt-0.5 shrink-0 ${tier.highlight ? "text-accent" : "text-gray-500"}`}>
-                        <path d="M3 8l3 3 7-7" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-                      </svg>
-                      {f}
-                    </li>
-                  ))}
-                </ul>
-                <a href="/contact" className={`block w-full rounded-full py-3 text-center text-[14px] font-semibold transition-all ${
-                  tier.highlight
-                    ? "bg-accent text-white hover:bg-accent-hover"
-                    : "border border-gray-600 text-white hover:border-accent hover:text-accent"
-                }`}>{tier.cta}</a>
+                {tier.features.length > 0 && (
+                  <ul className="mb-8 space-y-2.5">
+                    {tier.features.map((f) => (
+                      <li key={f} className="flex items-start gap-2.5 text-[14px] text-gray-300">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" className={`mt-0.5 shrink-0 ${tier.highlight ? "text-accent" : "text-gray-500"}`}>
+                          <path d="M3 8l3 3 7-7" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+                        </svg>
+                        {f}
+                      </li>
+                    ))}
+                  </ul>
+                )}
+                {tier.showCta && (
+                  <a href="/contact" className={`mt-auto block w-full rounded-full py-3 text-center text-[14px] font-semibold transition-all ${
+                    tier.highlight
+                      ? "bg-accent text-white hover:bg-accent-hover"
+                      : "border border-gray-600 text-white hover:border-accent hover:text-accent"
+                  }`}>{tier.cta}</a>
+                )}
               </div>
             </FadeIn>
           ))}

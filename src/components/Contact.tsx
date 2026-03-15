@@ -17,7 +17,7 @@ export default function Contact() {
           <p className="mx-auto mb-10 max-w-xl text-[16px] leading-relaxed text-gray-400">
             {t(
               locale,
-              "Start with a free security assessment of your AI agent deployments, or explore our technical documentation.",
+              "Start with a security assessment of your AI agent deployments, or explore our technical documentation.",
               "AIエージェントデプロイメントの無料セキュリティ評価から始めるか、技術ドキュメントをご覧ください。"
             )}
           </p>

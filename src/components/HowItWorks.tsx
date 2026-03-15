@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
-import { motion, useScroll, useTransform, useMotionValueEvent } from "framer-motion";
+import { motion, useScroll, useMotionValueEvent } from "framer-motion";
 import Image from "next/image";
 import { useLocale, t } from "@/lib/i18n";
 import { AnimatePresence } from "framer-motion";
@@ -62,59 +62,64 @@ export default function HowItWorks() {
       className="relative"
     >
       <div className="sticky top-0 h-screen flex items-center overflow-hidden">
-        <div className="relative mx-auto max-w-[1400px] w-full px-8 lg:px-16">
+        <div className="relative mx-auto max-w-[1400px] w-full px-12 lg:px-24">
           <div className="p-8 md:p-12">
             <div className="max-w-7xl mx-auto w-full">
               <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-10 text-center">
                 {t(locale, "How ASGUARD works", "ASGUARDの仕組み")}
               </h2>
 
-              <div className="flex flex-col md:grid md:grid-cols-2 gap-6 md:gap-10">
-                <div className="order-2 md:order-1 space-y-8">
-                  {features.map((feature, index) => (
-                    <motion.div
-                      key={index}
-                      className="flex items-center gap-6 md:gap-8"
-                      animate={{
-                        opacity: activeStep === index ? 1 : 0.3,
-                        scale: activeStep === index ? 1.02 : 1,
-                      }}
-                      transition={{ duration: 0.4 }}
-                    >
-                      <div
-                        className={`w-8 h-8 md:w-10 md:h-10 rounded-full flex items-center justify-center border-2 shrink-0 transition-all duration-300 ${
-                          activeStep >= index
-                            ? "bg-accent border-accent text-white scale-110"
-                            : "bg-surface border-gray-600 text-gray-500"
+              <div className="flex flex-col md:grid md:grid-cols-2 gap-8 md:gap-12 items-center">
+                <div className="order-2 md:order-1 space-y-2">
+                  {features.map((feature, index) => {
+                    const isActive = activeStep === index;
+                    return (
+                      <motion.div
+                        key={index}
+                        className={`relative pl-6 border-l-2 transition-colors duration-300 cursor-pointer ${
+                          isActive
+                            ? "border-accent"
+                            : "border-gray-700 hover:border-gray-500"
                         }`}
+                        animate={{
+                          opacity: isActive ? 1 : 0.5,
+                        }}
+                        transition={{ duration: 0.4 }}
+                        onClick={() => setActiveStep(index)}
                       >
-                        {activeStep >= index ? (
-                          <span className="text-lg font-bold">✓</span>
-                        ) : (
-                          <span className="text-lg font-semibold">{index + 1}</span>
-                        )}
-                      </div>
-
-                      <div className="flex-1">
-                        <h3 className="text-xl md:text-2xl font-semibold text-white">
+                        <h3
+                          className={`text-lg md:text-xl font-medium transition-colors duration-300 ${
+                            isActive ? "text-white" : "text-gray-400"
+                          }`}
+                        >
                           {feature.title}
                         </h3>
-                        <p className="text-sm md:text-base text-gray-400">
-                          {feature.content}
-                        </p>
-                      </div>
-                    </motion.div>
-                  ))}
+                        <AnimatePresence>
+                          {isActive && (
+                            <motion.p
+                              className="text-sm md:text-base text-gray-400 mt-2 leading-relaxed"
+                              initial={{ height: 0, opacity: 0 }}
+                              animate={{ height: "auto", opacity: 1 }}
+                              exit={{ height: 0, opacity: 0 }}
+                              transition={{ duration: 0.3, ease: "easeInOut" }}
+                            >
+                              {feature.content}
+                            </motion.p>
+                          )}
+                        </AnimatePresence>
+                      </motion.div>
+                    );
+                  })}
                 </div>
 
-                <div className="order-1 md:order-2 relative h-[200px] md:h-[300px] lg:h-[400px] overflow-hidden rounded-xl">
+                <div className="order-1 md:order-2 relative h-[220px] md:h-[300px] lg:h-[380px] overflow-hidden rounded-2xl">
                   <AnimatePresence mode="wait">
                     <motion.div
                       key={activeStep}
-                      className="absolute inset-0 rounded-xl overflow-hidden"
-                      initial={{ y: 100, opacity: 0, rotateX: -20 }}
-                      animate={{ y: 0, opacity: 1, rotateX: 0 }}
-                      exit={{ y: -100, opacity: 0, rotateX: 20 }}
+                      className="absolute inset-0 rounded-2xl overflow-hidden"
+                      initial={{ opacity: 0, scale: 1.05 }}
+                      animate={{ opacity: 1, scale: 1 }}
+                      exit={{ opacity: 0, scale: 0.95 }}
                       transition={{ duration: 0.5, ease: "easeInOut" }}
                     >
                       <Image
@@ -124,7 +129,6 @@ export default function HowItWorks() {
                         width={1000}
                         height={500}
                       />
-                      <div className="absolute bottom-0 left-0 right-0 h-2/3 bg-gradient-to-t from-black via-black/50 to-transparent" />
                     </motion.div>
                   </AnimatePresence>
                 </div>

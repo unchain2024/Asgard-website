@@ -115,7 +115,7 @@ export default function NewsPage() {
       <Navbar />
 
       <section className="relative pt-32 pb-20">
-        <div className="relative mx-auto max-w-[1400px] px-6 lg:px-10">
+        <div className="relative mx-auto max-w-[1400px] px-9 lg:px-16">
           <FadeIn>
             <h1 className="mb-14 text-3xl font-bold tracking-tight md:text-4xl lg:text-[2.75rem]">
               {t(locale, "The latest from ASGUARD", "ASGUARDの最新情報")}

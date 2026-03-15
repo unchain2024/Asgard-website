@@ -68,7 +68,7 @@ export default function Solutions() {
 
   return (
     <section id="solutions" className="relative section-gap">
-      <div className="relative mx-auto max-w-[1400px] px-6 lg:px-10">
+      <div className="relative mx-auto max-w-[1400px] px-9 lg:px-16">
         <FadeIn>
           <h2 className="mb-14 text-center text-3xl font-bold tracking-tight md:text-4xl lg:text-[2.75rem]">
             {t(locale, "Built for the threats AI agents actually face", "AIエージェントが実際に直面する脅威のために構築")}

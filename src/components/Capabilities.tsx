@@ -207,7 +207,7 @@ export default function Capabilities() {
   return (
     <section id="product" className="relative section-gap">
       <div className="absolute inset-0 glow-blue-teal" />
-      <div className="relative mx-auto max-w-[1400px] px-8 lg:px-16">
+      <div className="relative mx-auto max-w-[1400px] px-12 lg:px-24">
         <FadeIn>
           <h2 className="mb-12 text-center text-3xl font-bold tracking-tight md:text-4xl lg:text-[2.75rem]">
             {t(locale, "Layered defense across the AI agent lifecycle", "AIエージェントライフサイクル全体にわたる多層防御")}

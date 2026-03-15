@@ -84,7 +84,7 @@ export default function Problem() {
         <div className="absolute left-1/2 top-1/2 h-[600px] w-[600px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-accent/[0.04] blur-[120px]" />
       </div>
 
-      <div className="relative mx-auto max-w-[1400px] px-8 lg:px-16">
+      <div className="relative mx-auto max-w-[1400px] px-12 lg:px-24">
         <FadeIn>
           <div className="mx-auto mb-6 text-center">
             <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-red-500/20 bg-red-500/10 px-4 py-1.5 text-[12px] font-semibold uppercase tracking-wider text-red-400">

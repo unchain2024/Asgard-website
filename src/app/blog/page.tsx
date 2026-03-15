@@ -17,7 +17,7 @@ export default function BlogPage() {
 
       <section className="relative pt-32 pb-16">
         <div className="absolute inset-0 glow-subtle opacity-60" />
-        <div className="relative mx-auto max-w-[1400px] px-6 lg:px-10">
+        <div className="relative mx-auto max-w-[1400px] px-9 lg:px-16">
           <FadeIn>
             <div className="text-center">
               <h1 className="mb-4 text-4xl font-bold tracking-tight md:text-5xl lg:text-[3.25rem]">
@@ -36,7 +36,7 @@ export default function BlogPage() {
       </section>
 
       <section className="relative pb-20">
-        <div className="relative mx-auto max-w-[1400px] px-6 lg:px-10">
+        <div className="relative mx-auto max-w-[1400px] px-9 lg:px-16">
           <div className="space-y-12">
             {blogPosts.map((post, i) => (
               <FadeIn key={post.id} delay={i * 0.05}>

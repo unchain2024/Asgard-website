@@ -183,7 +183,7 @@ export function AgentBattle({
       <div ref={auroraRef} className="absolute inset-0" style={{ zIndex: 0 }} />
 
       {/* Text overlay */}
-      <div className="relative z-10 container mx-auto px-4 md:px-6 text-center">
+      <div className="relative z-10 container mx-auto px-6 md:px-9 text-center">
         <div className="max-w-4xl mx-auto">
           <h1 className="text-5xl sm:text-7xl md:text-8xl font-bold mb-4 tracking-tighter">
             <span className="inline-block text-transparent bg-clip-text bg-gradient-to-r from-violet-400 via-purple-300 to-violet-500/80">

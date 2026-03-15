@@ -15,7 +15,7 @@ export default function Stats() {
   return (
     <section className="relative section-gap">
       <div className="absolute inset-0 glow-center" />
-      <div className="relative mx-auto max-w-[1400px] px-6 lg:px-10">
+      <div className="relative mx-auto max-w-[1400px] px-9 lg:px-16">
         <FadeIn>
           <div className="grid gap-8 md:grid-cols-3">
             {stats.map((stat) => (

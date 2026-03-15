@@ -179,7 +179,7 @@ export default function ThreatsPage() {
 
       <section className="relative pt-32 pb-16">
         <div className="absolute inset-0 glow-subtle opacity-60" />
-        <div className="relative mx-auto max-w-[1400px] px-6 lg:px-10">
+        <div className="relative mx-auto max-w-[1400px] px-9 lg:px-16">
           <FadeIn>
             <div className="text-center">
               <h1 className="mb-4 text-4xl font-bold tracking-tight md:text-5xl lg:text-[3.25rem]">
@@ -198,7 +198,7 @@ export default function ThreatsPage() {
       </section>
 
       <section className="relative pb-20">
-        <div className="relative mx-auto max-w-[1400px] px-6 lg:px-10">
+        <div className="relative mx-auto max-w-[1400px] px-9 lg:px-16">
           <div className="space-y-10">
             {threats.map((threat, i) => {
               const c = colorMap[threat.color];
@@ -259,7 +259,7 @@ export default function ThreatsPage() {
                   href="/contact"
                   className="rounded-full bg-accent px-8 py-3.5 text-[15px] font-semibold text-white transition-all hover:bg-accent-hover hover:shadow-[0_0_30px_rgba(124,58,237,0.3)]"
                 >
-                  {t(locale, "Get a free security assessment", "無料セキュリティ評価を受ける")}
+                  {t(locale, "Get a security assessment", "セキュリティ評価を受ける")}
                 </a>
                 <a
                   href="/product"

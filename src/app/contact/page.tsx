@@ -23,7 +23,7 @@ export default function ContactPage() {
       <section className="relative min-h-screen pt-32 pb-20">
         <div className="absolute inset-0 glow-purple-blue opacity-50" />
 
-        <div className="relative mx-auto max-w-3xl px-6 lg:px-10">
+        <div className="relative mx-auto max-w-3xl px-9 lg:px-16">
           <FadeIn>
             <div className="mb-16 text-center">
               <h1 className="mb-4 text-4xl font-bold tracking-tight md:text-5xl lg:text-[3.25rem]">
@@ -32,7 +32,7 @@ export default function ContactPage() {
               <p className="mx-auto max-w-xl text-[16px] leading-relaxed text-gray-400">
                 {t(
                   locale,
-                  "Start with a free security assessment of your AI agent deployments, or talk to our team about your security needs.",
+                  "Start with a security assessment of your AI agent deployments, or talk to our team about your security needs.",
                   "AIエージェントデプロイメントの無料セキュリティ評価から始めるか、セキュリティニーズについて私たちのチームにご相談ください。"
                 )}
               </p>

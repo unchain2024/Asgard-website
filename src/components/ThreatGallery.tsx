@@ -132,7 +132,7 @@ export default function ThreatGallery() {
 
   return (
     <section className="relative section-gap">
-      <div className="container mx-auto max-w-[1400px] px-6 lg:px-10">
+      <div className="container mx-auto max-w-[1400px] px-9 lg:px-16">
         <div className="mb-8 flex flex-col justify-between md:mb-14 md:flex-row md:items-end">
           <div>
             <h2 className="mb-3 text-3xl font-bold tracking-tight md:text-4xl">

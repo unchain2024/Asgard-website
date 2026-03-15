@@ -42,7 +42,7 @@ export default function Innovation() {
     <section id="company" className="relative section-gap">
       <div className="absolute inset-0 glow-subtle" />
 
-      <div className="relative mx-auto max-w-[1400px] px-8 lg:px-16">
+      <div className="relative mx-auto max-w-[1400px] px-12 lg:px-24">
         <FadeIn>
           <div className="mb-14 flex flex-col items-start justify-between gap-4 md:flex-row md:items-end">
             <h2 className="text-3xl font-bold tracking-tight md:text-4xl lg:text-[2.75rem]">
@@ -85,15 +85,8 @@ export default function Innovation() {
         </div>
 
         <FadeIn delay={0.3}>
-          <div className="mt-20 relative overflow-hidden rounded-2xl border border-border bg-gradient-to-br from-accent/10 via-surface-light to-surface-light">
-            {/* Background decorative elements */}
-            <div className="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-accent/8 blur-3xl" />
-            <div className="absolute -bottom-16 -left-16 h-48 w-48 rounded-full bg-accent/5 blur-3xl" />
-            <div className="absolute right-10 top-10 opacity-[0.03]">
-              <Shield className="h-48 w-48" strokeWidth={0.5} />
-            </div>
-
-            <div className="relative flex flex-col items-center gap-6 px-8 py-14 text-center md:px-16 md:py-16">
+          <div className="mt-20 relative">
+            <div className="flex flex-col items-center gap-6 py-14 text-center md:py-16">
               <div className="inline-flex items-center gap-2 rounded-full border border-accent/20 bg-accent/10 px-4 py-1.5 text-[12px] font-semibold uppercase tracking-wider text-accent-light">
                 <Shield className="size-3.5" />
                 {t(locale, "Get protected today", "今すぐ保護を始める")}
@@ -110,7 +103,7 @@ export default function Innovation() {
               <p className="max-w-lg text-[15px] leading-relaxed text-gray-400">
                 {t(
                   locale,
-                  "Start with a free vulnerability assessment. Our team will red-team your AI agents and deliver a prioritized security report — no commitment required.",
+                  "Start with a vulnerability assessment. Our team will red-team your AI agents and deliver a prioritized security report — no commitment required.",
                   "無料の脆弱性評価から始めましょう。私たちのチームがAIエージェントのレッドチームテストを実施し、優先順位付きのセキュリティレポートをお届けします。"
                 )}
               </p>
@@ -120,7 +113,7 @@ export default function Innovation() {
                   href="/contact"
                   className="group rounded-full bg-accent px-8 py-3.5 text-[15px] font-semibold text-white transition-all hover:bg-accent-hover hover:shadow-[0_0_30px_rgba(124,58,237,0.4)]"
                 >
-                  {t(locale, "Start free assessment", "無料評価を始める")}
+                  {t(locale, "Start assessment", "評価を始める")}
                   <ArrowRight className="ml-2 inline-block size-4 transition-transform group-hover:translate-x-1" />
                 </a>
                 <a

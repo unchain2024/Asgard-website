@@ -20,7 +20,7 @@ export default function PricingPage() {
 
       {/* FAQ / Additional info */}
       <section className="relative section-gap">
-        <div className="relative mx-auto max-w-[1400px] px-6 lg:px-10">
+        <div className="relative mx-auto max-w-[1400px] px-9 lg:px-16">
           <FadeIn>
             <h2 className="mb-12 text-center text-3xl font-bold tracking-tight md:text-4xl">
               {t(locale, "Frequently asked questions", "よくある質問")}
@@ -55,11 +55,11 @@ export default function PricingPage() {
                   ),
                 },
                 {
-                  q: t(locale, "Is there a free trial?", "無料トライアルはありますか？"),
+                  q: t(locale, "How do I get started?", "どのように始めればよいですか？"),
                   a: t(
                     locale,
-                    "We offer a complimentary security assessment for all new customers. This gives you a clear picture of your current risk profile before committing to any paid plan.",
-                    "すべての新規のお客様に無料のセキュリティ評価を提供しています。有料プランにコミットする前に、現在のリスクプロファイルを明確に把握できます。"
+                    "Contact our team to schedule an initial consultation. We'll discuss your AI agent architecture and recommend the right engagement — starting with an ASSESS audit to establish your security baseline.",
+                    "初回コンサルテーションのスケジュールについては、私たちのチームにお問い合わせください。AIエージェントのアーキテクチャについて話し合い、セキュリティベースラインを確立するためのASSESS監査から始める適切なエンゲージメントをご提案します。"
                   ),
                 },
               ].map((faq) => (
