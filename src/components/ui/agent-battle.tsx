@@ -178,7 +178,7 @@ export function AgentBattle({
   }, []);
 
   return (
-    <div className="relative min-h-screen w-full flex items-center justify-center overflow-hidden bg-black">
+    <div className="relative min-h-[85vh] w-full flex items-center justify-center overflow-hidden bg-black">
       {/* Aurora shader background */}
       <div ref={auroraRef} className="absolute inset-0" style={{ zIndex: 0 }} />
 
