@@ -19,6 +19,7 @@ export default function Navbar() {
     { href: "/product", label: t(locale, "Product", "プロダクト") },
     { href: "/solutions", label: t(locale, "News", "ニュース") },
     { href: "/pricing", label: t(locale, "Pricing", "料金") },
+    { href: "/challenge", label: t(locale, "Challenge", "チャレンジ") },
   ];
 
   return (
