@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect, useCallback } from "react";
+import { useState, useEffect, useCallback, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useLocale, t } from "@/lib/i18n";
 
@@ -88,6 +88,7 @@ export default function Problem() {
   const [activeScenario, setActiveScenario] = useState<ScenarioKey>("injection");
   const [activeStepIdx, setActiveStepIdx] = useState(0);
   const [isAutoPlaying, setIsAutoPlaying] = useState(true);
+  const isHovering = useRef(false);
 
   const scenarios: Scenario[] = [
     {
@@ -253,13 +254,13 @@ export default function Problem() {
 
   const currentScenario = scenarios.find((s) => s.key === activeScenario)!;
 
-  // Auto-play through steps
+  // Auto-play through steps (pauses on hover)
   useEffect(() => {
     if (!isAutoPlaying) return;
     const timer = setInterval(() => {
+      if (isHovering.current) return;
       setActiveStepIdx((prev) => {
         if (prev >= currentScenario.steps.length - 1) {
-          // move to next scenario
           const keys: ScenarioKey[] = ["injection", "exfiltration", "hijacking"];
           const nextIdx = (keys.indexOf(activeScenario) + 1) % keys.length;
           setActiveScenario(keys[nextIdx]);
@@ -378,6 +379,8 @@ export default function Problem() {
                   <motion.button
                     key={`${activeScenario}-${step.num}`}
                     onClick={() => { setActiveStepIdx(idx); setIsAutoPlaying(false); }}
+                    onMouseEnter={() => { isHovering.current = true; }}
+                    onMouseLeave={() => { isHovering.current = false; }}
                     className="relative text-left w-full min-w-0"
                     initial={{ opacity: 0, y: 30 }}
                     animate={{ opacity: 1, y: 0 }}

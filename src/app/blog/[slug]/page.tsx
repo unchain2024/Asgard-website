@@ -95,16 +95,13 @@ export default function BlogArticlePage() {
               {/* Divider */}
               <div className="mb-10 h-px bg-border" />
 
-              {/* Body points */}
-              <div className="space-y-6">
+              {/* Body */}
+              <div className="space-y-8">
                 {(locale === "ja" ? post.body.ja : post.body.en).map(
                   (paragraph, j) => (
-                    <div key={j} className="flex items-start gap-4">
-                      <span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
-                      <p className="text-[15px] leading-relaxed text-gray-400">
-                        {paragraph}
-                      </p>
-                    </div>
+                    <p key={j} className="text-[15px] leading-[1.85] text-gray-400">
+                      {paragraph}
+                    </p>
                   )
                 )}
               </div>
