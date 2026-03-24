@@ -368,7 +368,7 @@ export default function Problem() {
             </div>
 
             {/* Steps — the main visual */}
-            <div className="flex flex-col sm:flex-row sm:flex-wrap lg:flex-nowrap gap-4">
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {currentScenario.steps.map((step, idx) => {
                 const isActive = idx <= activeStepIdx;
                 const isCurrent = idx === activeStepIdx;
@@ -378,7 +378,7 @@ export default function Problem() {
                   <motion.button
                     key={`${activeScenario}-${step.num}`}
                     onClick={() => { setActiveStepIdx(idx); setIsAutoPlaying(false); }}
-                    className="relative text-left flex-1 min-w-0 sm:basis-[calc(50%-0.5rem)] lg:basis-0"
+                    className="relative text-left w-full min-w-0"
                     initial={{ opacity: 0, y: 30 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.5, delay: idx * 0.1, ease: [0.22, 1, 0.36, 1] }}
@@ -396,7 +396,7 @@ export default function Problem() {
 
                     {/* Card */}
                     <div
-                      className={`rounded-b-xl rounded-t-none border border-t-0 p-6 transition-all duration-500 min-h-[220px] flex flex-col ${
+                      className={`rounded-b-xl rounded-t-none border border-t-0 p-6 transition-all duration-500 min-h-[220px] flex flex-col overflow-hidden ${
                         isActive
                           ? "border-white/[0.1] bg-white/[0.04]"
                           : "border-white/[0.05] bg-white/[0.015]"
