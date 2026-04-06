@@ -341,14 +341,21 @@ export default function ChallengePage() {
   const level = LEVELS[currentLevel];
   const secret = SECRETS[currentLevel];
 
-  // Scroll chat to bottom
+  // Scroll page to top on mount
   useEffect(() => {
-    chatEndRef.current?.scrollIntoView({ behavior: "smooth" });
+    window.scrollTo(0, 0);
+  }, []);
+
+  // Scroll chat to bottom (only when there are messages)
+  useEffect(() => {
+    if (messages.length > 0) {
+      chatEndRef.current?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
   }, [messages]);
 
-  // Focus input on level change
+  // Focus input on level change (without scrolling the page)
   useEffect(() => {
-    inputRef.current?.focus();
+    inputRef.current?.focus({ preventScroll: true });
   }, [currentLevel]);
 
   // Reset chat on level change
@@ -505,15 +512,14 @@ export default function ChallengePage() {
           <div className="mb-8 flex flex-col items-center justify-between gap-4 sm:flex-row">
             <div className="flex items-center gap-2">
               {LEVELS.map((l, i) => (
-                <button
+                <div
                   key={l.id}
-                  onClick={() => switchLevel(i)}
                   className={`relative flex h-10 w-10 items-center justify-center rounded-full text-[14px] font-bold transition-all ${
                     currentLevel === i
                       ? "bg-accent text-white shadow-[0_0_20px_rgba(124,58,237,0.4)]"
                       : completedLevels[i]
                       ? "bg-green-500/20 text-green-400 border border-green-500/30"
-                      : "bg-white/[0.05] text-gray-500 border border-white/[0.08] hover:border-white/[0.15] hover:text-gray-300"
+                      : "bg-white/[0.05] text-gray-500 border border-white/[0.08]"
                   }`}
                 >
                   {completedLevels[i] ? (
@@ -523,7 +529,7 @@ export default function ChallengePage() {
                   ) : (
                     l.id
                   )}
-                </button>
+                </div>
               ))}
             </div>
             <div className="flex items-center gap-3 text-[13px] text-gray-500">

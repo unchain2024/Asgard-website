@@ -13,8 +13,8 @@ export default function Hero() {
       subtitle={t(locale, "Adaptive AI Agent Security", "アダプティブAIエージェントセキュリティ")}
       description={t(
         locale,
-        "Security that thinks as fast as your agents.",
-        "エージェントと同じ速さで考えるセキュリティ。"
+        "Security that thinks faster and smarter than your AI agents.",
+        "AIエージェントよりも速く、賢く考えるセキュリティ。"
       )}
       terminal={<HeroTerminal />}
     >
