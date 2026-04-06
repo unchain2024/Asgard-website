@@ -773,7 +773,7 @@ export default function ChallengePage() {
               }
             </p>
             <a
-              href="/contact"
+              href={`/${locale}/contact`}
               className="inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3 text-[14px] font-semibold text-white transition-all hover:bg-accent-hover hover:shadow-[0_0_30px_rgba(124,58,237,0.3)]"
             >
               {t(locale, "Protect your AI agents", "AIエージェントを保護する")}

@@ -28,7 +28,7 @@ export default function BlogArticlePage() {
               {t(locale, "Article not found", "記事が見つかりません")}
             </p>
             <Link
-              href="/blog"
+              href={`/${locale}/blog`}
               className="rounded-full bg-accent px-6 py-2.5 text-[14px] font-semibold text-white transition-all hover:bg-accent-hover"
             >
               {t(locale, "Back to blog", "ブログに戻る")}
@@ -66,7 +66,7 @@ export default function BlogArticlePage() {
             <div className="-mt-16 relative">
               {/* Back link */}
               <Link
-                href="/solutions"
+                href={`/${locale}/solutions`}
                 className="mb-8 inline-flex items-center gap-1.5 text-[13px] font-medium text-gray-400 transition-colors hover:text-white"
               >
                 <ArrowLeft className="size-3.5" />
@@ -116,7 +116,7 @@ export default function BlogArticlePage() {
                   )}
                 </p>
                 <a
-                  href="/contact"
+                  href={`/${locale}/contact`}
                   className="inline-block rounded-full bg-accent px-8 py-3 text-[14px] font-semibold text-white transition-all hover:bg-accent-hover hover:shadow-[0_0_30px_rgba(124,58,237,0.3)]"
                 >
                   {t(locale, "Get a security assessment", "セキュリティ評価を受ける")}
@@ -127,7 +127,7 @@ export default function BlogArticlePage() {
               <div className="mt-14 grid grid-cols-2 gap-4">
                 {prevPost ? (
                   <Link
-                    href={`/blog/${prevPost.id}`}
+                    href={`/${locale}/blog/${prevPost.id}`}
                     className="group flex flex-col rounded-xl border border-border p-5 transition-all hover:border-accent/30"
                   >
                     <span className="mb-2 flex items-center gap-1 text-[12px] text-gray-500">
@@ -143,7 +143,7 @@ export default function BlogArticlePage() {
                 )}
                 {nextPost ? (
                   <Link
-                    href={`/blog/${nextPost.id}`}
+                    href={`/${locale}/blog/${nextPost.id}`}
                     className="group flex flex-col items-end rounded-xl border border-border p-5 text-right transition-all hover:border-accent/30"
                   >
                     <span className="mb-2 flex items-center gap-1 text-[12px] text-gray-500">

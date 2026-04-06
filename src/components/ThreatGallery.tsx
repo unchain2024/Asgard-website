@@ -139,7 +139,7 @@ export default function ThreatGallery() {
               {t(locale, "Built for the threats AI agents actually face", "AIエージェントが実際に直面する脅威に対応")}
             </h2>
             <a
-              href="/threats"
+              href={`/${locale}/threats`}
               className="group flex items-center gap-1 text-sm font-medium text-gray-400 transition-colors hover:text-white"
             >
               {t(locale, "Explore all threats", "すべての脅威を見る")}

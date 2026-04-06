@@ -303,7 +303,7 @@ export default function SpotInjection() {
               {t(locale, "Play Again", "もう一度")}
             </button>
             <a
-              href="/contact"
+              href={`/${locale}/contact`}
               className="rounded-full bg-accent px-6 py-3 text-[14px] font-semibold text-white transition-all hover:bg-accent-hover"
             >
               {t(locale, "Get ASGUARD", "ASGUARDを導入")}

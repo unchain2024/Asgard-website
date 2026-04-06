@@ -256,13 +256,13 @@ export default function ThreatsPage() {
               </p>
               <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
                 <a
-                  href="/contact"
+                  href={`/${locale}/contact`}
                   className="rounded-full bg-accent px-8 py-3.5 text-[15px] font-semibold text-white transition-all hover:bg-accent-hover hover:shadow-[0_0_30px_rgba(124,58,237,0.3)]"
                 >
                   {t(locale, "Get a security assessment", "セキュリティ評価を受ける")}
                 </a>
                 <a
-                  href="/product"
+                  href={`/${locale}/product`}
                   className="rounded-full border border-gray-600 px-8 py-3.5 text-[15px] font-semibold text-white transition-all hover:border-gray-400"
                 >
                   {t(locale, "See how ASGUARD helps", "ASGUARDの効果を見る")}

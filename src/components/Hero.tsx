@@ -19,7 +19,7 @@ export default function Hero() {
       terminal={<HeroTerminal />}
     >
       <a
-        href="/contact"
+        href={`/${locale}/contact`}
         className="rounded-full bg-accent px-10 py-4 text-base font-semibold text-white transition-all hover:bg-accent-hover hover:shadow-[0_0_30px_rgba(124,58,237,0.3)]"
       >
         {t(locale, "Request Assessment", "セキュリティ評価を依頼")}

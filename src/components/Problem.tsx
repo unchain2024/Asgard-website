@@ -496,7 +496,7 @@ export default function Problem() {
                   </div>
                 </div>
                 <a
-                  href="/contact"
+                  href={`/${locale}/contact`}
                   className="shrink-0 rounded-full bg-green-500/10 border border-green-500/20 px-5 py-2 text-[13px] font-semibold text-green-400 transition-all hover:bg-green-500/20"
                 >
                   {t(locale, "Get protected", "保護を受ける")}

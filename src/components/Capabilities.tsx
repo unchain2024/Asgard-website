@@ -248,7 +248,7 @@ export default function Capabilities() {
                 </li>
               ))}
             </ul>
-            <a href="/contact" className="inline-flex items-center gap-1.5 text-[15px] font-semibold text-accent transition-colors hover:text-accent-light">
+            <a href={`/${locale}/contact`} className="inline-flex items-center gap-1.5 text-[15px] font-semibold text-accent transition-colors hover:text-accent-light">
               {t(locale, "Learn more", "詳しく見る")}
               <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M3 8h10M9 4l4 4-4 4" />

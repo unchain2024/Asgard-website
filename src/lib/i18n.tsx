@@ -1,18 +1,20 @@
 "use client";
 
-import { createContext, useContext, useState, type ReactNode } from "react";
+import { createContext, useContext, type ReactNode } from "react";
 
 export type Locale = "en" | "ja";
 
-const LocaleContext = createContext<{
-  locale: Locale;
-  setLocale: (l: Locale) => void;
-}>({ locale: "en", setLocale: () => {} });
+const LocaleContext = createContext<{ locale: Locale }>({ locale: "ja" });
 
-export function LocaleProvider({ children }: { children: ReactNode }) {
-  const [locale, setLocale] = useState<Locale>("en");
+export function LocaleProvider({
+  locale,
+  children,
+}: {
+  locale: Locale;
+  children: ReactNode;
+}) {
   return (
-    <LocaleContext.Provider value={{ locale, setLocale }}>
+    <LocaleContext.Provider value={{ locale }}>
       {children}
     </LocaleContext.Provider>
   );
