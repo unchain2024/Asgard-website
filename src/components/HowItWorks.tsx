@@ -12,47 +12,32 @@ export default function HowItWorks() {
   const steps = [
     {
       num: "01",
-      title: t(locale, "Assess", "評価"),
-      summary: t(locale, "Uncover vulnerabilities", "脆弱性を発見"),
+      title: t(locale, "Design Partner", "デザインパートナー"),
+      summary: t(locale, "We break your agents — for free", "エージェントを無料で破壊します"),
       content: t(
         locale,
-        "We red-team your AI agents to uncover prompt injection vulnerabilities, data exfiltration risks, and behavioral weaknesses. You get a full vulnerability report with prioritized remediation steps.",
-        "AIエージェントのレッドチームテストを実施し、プロンプトインジェクションの脆弱性、データ漏洩リスク、行動上の弱点を発見します。優先順位付けされた改善ステップを含む完全な脆弱性レポートを提供します。"
+        "We're looking for strategic partners who want to stress-test their AI agents before attackers do. We run enterprise-level adversarial attacks against your agents, find every vulnerability, and deliver a full report — at no cost.",
+        "攻撃者より先にAIエージェントのストレステストを行いたい戦略的パートナーを探しています。エンタープライズレベルの敵対的攻撃を実行し、すべての脆弱性を発見し、完全なレポートを無料で提供します。"
       ),
       metrics: [
         { label: t(locale, "Attack vectors tested", "テスト攻撃ベクター"), value: "2,400+" },
         { label: t(locale, "Avg. vulnerabilities found", "平均発見脆弱性数"), value: "18" },
-        { label: t(locale, "Report delivery", "レポート納品"), value: t(locale, "48 hrs", "48時間") },
+        { label: t(locale, "Cost", "コスト"), value: t(locale, "Free", "無料") },
       ],
     },
     {
       num: "02",
       title: t(locale, "Protect", "保護"),
-      summary: t(locale, "Real-time defense layer", "リアルタイム防御レイヤー"),
+      summary: t(locale, "Active defense, always on", "常時アクティブ防御"),
       content: t(
         locale,
-        "ASGUARD sits between your agents and external inputs — filtering adversarial content, detecting anomalous behavior, and enforcing security policies. Always on, sub-50ms latency.",
-        "ASGUARDはエージェントと外部入力の間に位置し、敵対的コンテンツのフィルタリング、異常行動の検出、セキュリティポリシーの適用を行います。常時稼働、50ms以下のレイテンシ。"
+        "Continuous real-time protection for your AI agents. ASGUARD sits between your agents and external inputs — filtering adversarial content, detecting anomalous behavior, and enforcing security policies in under 50ms.",
+        "AIエージェントの継続的なリアルタイム保護。ASGUARDはエージェントと外部入力の間に位置し、敵対的コンテンツのフィルタリング、異常行動の検出、セキュリティポリシーの適用を50ms以下で実行します。"
       ),
       metrics: [
         { label: t(locale, "Latency", "レイテンシ"), value: "<50ms" },
         { label: t(locale, "Uptime SLA", "稼働率SLA"), value: "99.99%" },
         { label: t(locale, "Threats blocked", "ブロック脅威"), value: "1.2M+" },
-      ],
-    },
-    {
-      num: "03",
-      title: t(locale, "Scale", "拡大"),
-      summary: t(locale, "Enterprise-grade expansion", "エンタープライズ拡張"),
-      content: t(
-        locale,
-        "As your AI agent deployments expand, ASGUARD scales with you — custom policies, dedicated support, compliance packaging, and enterprise SLAs for regulated industries.",
-        "AIエージェントのデプロイメントが拡大しても、ASGUARDがスケールします — カスタムポリシー、専任サポート、コンプライアンスパッケージング、規制産業向けのエンタープライズSLA。"
-      ),
-      metrics: [
-        { label: t(locale, "Agents supported", "対応エージェント数"), value: t(locale, "Unlimited", "無制限") },
-        { label: t(locale, "Custom policies", "カスタムポリシー"), value: "∞" },
-        { label: t(locale, "Compliance", "コンプライアンス"), value: "SOC 2, ISO" },
       ],
     },
   ];
@@ -81,7 +66,7 @@ export default function HowItWorks() {
             {t(locale, "How it works", "仕組み")}
           </p>
           <h2 className="text-3xl md:text-4xl font-bold mb-12 text-white">
-            {t(locale, "Three steps to secure your AI agents", "AIエージェントを保護する3つのステップ")}
+            {t(locale, "Two ways to secure your AI agents", "AIエージェントを保護する2つの方法")}
           </h2>
 
           <div className="grid md:grid-cols-[1fr_1.2fr] gap-10 lg:gap-16 items-start">

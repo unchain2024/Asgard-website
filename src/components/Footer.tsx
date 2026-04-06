@@ -38,7 +38,6 @@ export default function Footer() {
                 { label: t(locale, "How It Works", "仕組み"), href: "/product" },
                 { label: t(locale, "Solutions", "ソリューション"), href: "/solutions" },
                 { label: t(locale, "Pricing", "料金"), href: "/pricing" },
-                { label: t(locale, "Documentation", "ドキュメント"), href: "#" },
               ].map((item) => (
                 <li key={item.label}>
                   <Link href={item.href} className="text-[13px] text-gray-500 transition-colors hover:text-white">{item.label}</Link>
@@ -77,11 +76,6 @@ export default function Footer() {
           <p className="text-[12px] text-gray-600">
             &copy; {new Date().getFullYear()} UNCHAIN Inc. {t(locale, "All rights reserved.", "全著作権所有。")}
           </p>
-          <div className="flex gap-6">
-            {["LinkedIn", "X / Twitter", "GitHub"].map((s) => (
-              <a key={s} href="#" className="text-[12px] text-gray-600 transition-colors hover:text-white">{s}</a>
-            ))}
-          </div>
         </div>
       </div>
     </footer>

@@ -309,14 +309,16 @@ export default function ProductPage() {
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /></svg>
                 {t(locale, "Platform", "プラットフォーム")}
               </div>
-              <h1 className="mb-6 text-4xl font-bold tracking-tight md:text-5xl lg:text-[3.5rem] leading-[1.1]">
-                {t(locale, "Security that thinks as fast as your agents", "エージェントと同じ速度で考えるセキュリティ")}
+              <h1 className="mb-6 text-5xl font-bold tracking-tighter md:text-6xl lg:text-7xl leading-[1.05]">
+                <span className="inline-block text-transparent bg-clip-text bg-gradient-to-r from-violet-400 via-purple-300 to-violet-500/80">
+                  ASGUARD
+                </span>
               </h1>
-              <p className="mb-8 max-w-lg text-[16px] leading-relaxed text-gray-400">
+              <p className="mb-8 text-4xl font-bold tracking-tight md:text-5xl lg:text-[3.5rem] leading-[1.1] text-white">
                 {t(
                   locale,
-                  "A real-time defense layer that sits between your AI agents and external inputs — intercepting, analyzing, and neutralizing threats before they reach your models.",
-                  "AIエージェントと外部入力の間に位置するリアルタイム防御レイヤー — 脅威がモデルに到達する前に傍受、分析、無効化します。"
+                  "Security that thinks faster and smarter than your AI agents.",
+                  "AIエージェントよりも速く、賢く考えるセキュリティ。"
                 )}
               </p>
               <div className="flex flex-col gap-3 sm:flex-row">
@@ -325,12 +327,6 @@ export default function ProductPage() {
                   className="rounded-full bg-accent px-8 py-3.5 text-center text-[15px] font-semibold text-white transition-all hover:bg-accent-hover hover:shadow-[0_0_30px_rgba(124,58,237,0.3)]"
                 >
                   {t(locale, "Request Assessment", "セキュリティ評価を依頼")}
-                </a>
-                <a
-                  href="#architecture"
-                  className="rounded-full border border-gray-600 px-8 py-3.5 text-center text-[15px] font-semibold text-white transition-all hover:border-gray-400"
-                >
-                  {t(locale, "See how it works", "仕組みを見る")}
                 </a>
               </div>
             </FadeIn>
