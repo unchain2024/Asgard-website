@@ -2,10 +2,13 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import { usePathname, useRouter } from "next/navigation";
 import { useLocale, t } from "@/lib/i18n";
 
 export default function Navbar() {
-  const { locale, setLocale } = useLocale();
+  const { locale } = useLocale();
+  const pathname = usePathname();
+  const router = useRouter();
   const [scrolled, setScrolled] = useState(false);
   const [isOpen, setIsOpen] = useState(false);
 
@@ -15,10 +18,17 @@ export default function Navbar() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  function switchLocale() {
+    const otherLocale = locale === "en" ? "ja" : "en";
+    // Replace current locale prefix with the other one
+    const pathWithoutLocale = pathname.replace(/^\/(en|ja)/, "");
+    router.push(`/${otherLocale}${pathWithoutLocale || "/"}`);
+  }
+
   const navLinks = [
-    { href: "/product", label: t(locale, "Product", "プロダクト") },
-    { href: "/solutions", label: t(locale, "News", "ニュース") },
-    { href: "/pricing", label: t(locale, "Pricing", "料金") },
+    { href: `/${locale}/product`, label: t(locale, "Product", "プロダクト") },
+    { href: `/${locale}/solutions`, label: t(locale, "News", "ニュース") },
+    { href: `/${locale}/pricing`, label: t(locale, "Pricing", "料金") },
   ];
 
   return (
@@ -30,7 +40,7 @@ export default function Navbar() {
       }`}
     >
       <div className="mx-auto flex max-w-[1400px] items-center justify-between px-8 py-4 lg:px-16">
-        <Link href="/" className="flex items-center gap-2">
+        <Link href={`/${locale}`} className="flex items-center gap-2">
           <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
             <path d="M16 3L4 28h4.5l2.5-6h10l2.5 6H28L16 3zm0 8.5L20 22h-8l4-10.5z" fill="#7c3aed" />
           </svg>
@@ -61,13 +71,13 @@ export default function Navbar() {
 
         <div className="hidden items-center gap-4 lg:flex">
           <button
-            onClick={() => setLocale(locale === "en" ? "ja" : "en")}
+            onClick={switchLocale}
             className="rounded-full border border-gray-700 px-3 py-1.5 text-[13px] font-medium text-gray-300 transition-colors hover:border-gray-500 hover:text-white"
           >
             {locale === "en" ? "JP" : "EN"}
           </button>
           <Link
-            href="/contact"
+            href={`/${locale}/contact`}
             className="rounded-full bg-accent px-6 py-2.5 text-[14px] font-semibold text-white transition-all hover:bg-accent-hover"
           >
             {t(locale, "Request Demo", "デモを予約")}
@@ -109,13 +119,13 @@ export default function Navbar() {
             </a>
             <div className="mt-4 flex items-center gap-3">
               <button
-                onClick={() => setLocale(locale === "en" ? "ja" : "en")}
+                onClick={switchLocale}
                 className="rounded-full border border-gray-700 px-3 py-2.5 text-[13px] font-medium text-gray-300"
               >
                 {locale === "en" ? "JP" : "EN"}
               </button>
               <Link
-                href="/contact"
+                href={`/${locale}/contact`}
                 onClick={() => setIsOpen(false)}
                 className="flex-1 rounded-full bg-accent px-6 py-3 text-center text-[14px] font-semibold text-white"
               >

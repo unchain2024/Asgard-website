@@ -75,13 +75,13 @@ export default function TerminalDemo() {
             </p>
             <div className="flex flex-col gap-3 sm:flex-row">
               <Link
-                href="/contact"
+                href={`/${locale}/contact`}
                 className="rounded-full bg-accent px-7 py-3 text-center text-[14px] font-semibold text-white transition-all hover:bg-accent-hover hover:shadow-[0_0_30px_rgba(124,58,237,0.3)]"
               >
                 {t(locale, "Request a demo", "デモを依頼")}
               </Link>
               <Link
-                href="/challenge"
+                href={`/${locale}/challenge`}
                 className="rounded-full border border-gray-600 px-7 py-3 text-center text-[14px] font-semibold text-white transition-all hover:border-gray-400 hover:bg-white/5"
               >
                 {t(locale, "Try the Challenge", "チャレンジに挑戦")}

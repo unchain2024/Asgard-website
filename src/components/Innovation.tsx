@@ -12,28 +12,28 @@ export default function Innovation() {
       id: "rice-competition",
       category: t(locale, "Recognition", "受賞"),
       title: t(locale, "Rice Business Plan Competition 2026 — Top 42 of 600+ global teams", "ライス大学ビジネスプランコンペティション2026 — 上位42チームに選出"),
-      url: "/solutions",
+      url: `/${locale}/solutions`,
       image: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&h=400&fit=crop",
     },
     {
       id: "takeoff-tokyo",
       category: t(locale, "Event", "イベント"),
       title: t(locale, "ASGUARD at Takeoff Tokyo 2026 — live defense demo", "Takeoff Tokyo 2026でのASGUARD — ライブ防御デモ"),
-      url: "/solutions",
+      url: `/${locale}/solutions`,
       image: "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=600&h=400&fit=crop",
     },
     {
       id: "fintech-case-study",
       category: t(locale, "Case Study", "導入事例"),
       title: t(locale, "Securing enterprise AI agents at scale — a fintech pilot", "エンタープライズAIエージェントの大規模セキュリティ — フィンテックパイロット"),
-      url: "/solutions",
+      url: `/${locale}/solutions`,
       image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop",
     },
     {
       id: "owasp-2025",
       category: t(locale, "Industry Report", "業界レポート"),
       title: t(locale, "OWASP Names Prompt Injection the #1 LLM Threat for 2025", "OWASPが2025年のLLM脅威第1位にプロンプトインジェクションを指定"),
-      url: "/solutions",
+      url: `/${locale}/solutions`,
       image: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=600&h=400&fit=crop",
     },
   ];
@@ -49,7 +49,7 @@ export default function Innovation() {
               {t(locale, "The latest from ASGUARD", "ASGUARDの最新情報")}
             </h2>
             <a
-              href="/solutions"
+              href={`/${locale}/solutions`}
               className="group flex shrink-0 items-center gap-1 text-sm font-medium text-gray-400 transition-colors hover:text-white"
             >
               {t(locale, "View all news", "すべてのニュースを見る")}
@@ -110,14 +110,14 @@ export default function Innovation() {
 
               <div className="mt-2 flex flex-col items-center gap-3 sm:flex-row">
                 <a
-                  href="/contact"
+                  href={`/${locale}/contact`}
                   className="group rounded-full bg-accent px-8 py-3.5 text-[15px] font-semibold text-white transition-all hover:bg-accent-hover hover:shadow-[0_0_30px_rgba(124,58,237,0.4)]"
                 >
                   {t(locale, "Start assessment", "評価を始める")}
                   <ArrowRight className="ml-2 inline-block size-4 transition-transform group-hover:translate-x-1" />
                 </a>
                 <a
-                  href="/pricing"
+                  href={`/${locale}/pricing`}
                   className="rounded-full border border-gray-600 px-8 py-3.5 text-[15px] font-semibold text-white transition-all hover:border-gray-400 hover:bg-white/5"
                 >
                   {t(locale, "View pricing plans", "料金プランを見る")}

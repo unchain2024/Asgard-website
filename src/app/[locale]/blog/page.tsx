@@ -40,7 +40,7 @@ export default function BlogPage() {
           <div className="space-y-12">
             {blogPosts.map((post, i) => (
               <FadeIn key={post.id} delay={i * 0.05}>
-                <Link href={`/blog/${post.id}`} className="group block">
+                <Link href={`/${locale}/blog/${post.id}`} className="group block">
                   <article className="relative overflow-hidden rounded-2xl border border-border bg-surface transition-all duration-300 hover:border-accent/30">
                     <div className="aspect-[21/9] w-full overflow-hidden">
                       <img

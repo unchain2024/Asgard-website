@@ -321,7 +321,7 @@ export default function ProductPage() {
               </p>
               <div className="flex flex-col gap-3 sm:flex-row">
                 <a
-                  href="/contact"
+                  href={`/${locale}/contact`}
                   className="rounded-full bg-accent px-8 py-3.5 text-center text-[15px] font-semibold text-white transition-all hover:bg-accent-hover hover:shadow-[0_0_30px_rgba(124,58,237,0.3)]"
                 >
                   {t(locale, "Request Assessment", "セキュリティ評価を依頼")}

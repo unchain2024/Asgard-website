@@ -135,7 +135,7 @@ export default function Pricing() {
                   </ul>
                 )}
                 {tier.showCta && (
-                  <a href="/contact" className={`mt-auto block w-full rounded-full py-3 text-center text-[14px] font-semibold transition-all ${
+                  <a href={`/${locale}/contact`} className={`mt-auto block w-full rounded-full py-3 text-center text-[14px] font-semibold transition-all ${
                     tier.highlight
                       ? "bg-accent text-white hover:bg-accent-hover"
                       : "border border-gray-600 text-white hover:border-accent hover:text-accent"

@@ -35,9 +35,9 @@ export default function Footer() {
             </h4>
             <ul className="space-y-2.5">
               {[
-                { label: t(locale, "How It Works", "仕組み"), href: "/product" },
-                { label: t(locale, "Solutions", "ソリューション"), href: "/solutions" },
-                { label: t(locale, "Pricing", "料金"), href: "/pricing" },
+                { label: t(locale, "How It Works", "仕組み"), href: `/${locale}/product` },
+                { label: t(locale, "Solutions", "ソリューション"), href: `/${locale}/solutions` },
+                { label: t(locale, "Pricing", "料金"), href: `/${locale}/pricing` },
                 { label: t(locale, "Documentation", "ドキュメント"), href: "#" },
               ].map((item) => (
                 <li key={item.label}>

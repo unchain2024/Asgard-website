@@ -26,7 +26,7 @@ export default function NewsPage() {
           <div className="grid grid-cols-1 gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
             {blogPosts.map((post, i) => (
               <FadeIn key={post.id} delay={i * 0.06}>
-                <Link href={`/blog/${post.id}`} className="group flex flex-col">
+                <Link href={`/${locale}/blog/${post.id}`} className="group flex flex-col">
                   <div className="mb-4 overflow-hidden rounded-xl">
                     <img
                       src={post.image}
