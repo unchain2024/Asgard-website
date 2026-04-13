@@ -16,11 +16,11 @@ export default function HowItWorks() {
       summary: t(locale, "We break your agents — for free", "エージェントを無料で破壊します"),
       content: t(
         locale,
-        "We're looking for strategic partners who want to stress-test their AI agents before attackers do. We run enterprise-level adversarial attacks against your agents, find every vulnerability, and deliver a full report — at no cost.",
-        "攻撃者より先にAIエージェントのストレステストを行いたい戦略的パートナーを探しています。エンタープライズレベルの敵対的攻撃を実行し、すべての脆弱性を発見し、完全なレポートを無料で提供します。"
+        "We're looking for strategic partners who want to find and fix vulnerabilities in their AI agents before attackers do. We test your agents, identify every weakness, and deliver a full security report — at no cost.",
+        "攻撃者より先にAIエージェントの脆弱性を発見・修正したい戦略的パートナーを探しています。エージェントをテストし、すべての弱点を特定し、完全なセキュリティレポートを無料で提供します。"
       ),
       metrics: [
-        { label: t(locale, "Attack vectors tested", "テスト攻撃ベクター"), value: "2,400+" },
+        { label: t(locale, "Comprehensive testing", "包括的なテスト"), value: t(locale, "Full coverage", "完全カバー") },
         { label: t(locale, "Avg. vulnerabilities found", "平均発見脆弱性数"), value: "18" },
         { label: t(locale, "Cost", "コスト"), value: t(locale, "Free", "無料") },
       ],
@@ -31,8 +31,8 @@ export default function HowItWorks() {
       summary: t(locale, "Active defense, always on", "常時アクティブ防御"),
       content: t(
         locale,
-        "Continuous real-time protection for your AI agents. ASGUARD sits between your agents and external inputs — filtering adversarial content, detecting anomalous behavior, and enforcing security policies in under 50ms.",
-        "AIエージェントの継続的なリアルタイム保護。ASGUARDはエージェントと外部入力の間に位置し、敵対的コンテンツのフィルタリング、異常行動の検出、セキュリティポリシーの適用を50ms以下で実行します。"
+        "Continuous real-time protection for your AI agents. ASGUARD stops threats, prevents data leaks, and enforces your security policies — keeping your agents safe around the clock.",
+        "AIエージェントの継続的なリアルタイム保護。ASGUARDが脅威を阻止し、データ漏洩を防ぎ、セキュリティポリシーを適用 — エージェントを24時間365日保護します。"
       ),
       metrics: [
         { label: t(locale, "Latency", "レイテンシ"), value: "<50ms" },

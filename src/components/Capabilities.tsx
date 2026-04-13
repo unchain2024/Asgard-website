@@ -16,13 +16,13 @@ export default function Capabilities() {
       headline: t(locale, "Stop prompt injection before it reaches your agents", "プロンプトインジェクションをエージェントに届く前にブロック"),
       description: t(
         locale,
-        "ASGUARD's multi-layer detection engine analyzes every input in real-time, identifying and neutralizing injection attempts — from simple role-play exploits to sophisticated multi-turn attacks. Our adaptive models learn from emerging attack patterns, keeping your agents protected against zero-day injection techniques.",
-        "ASGUARDの多層検出エンジンは、すべての入力をリアルタイムで分析し、シンプルなロールプレイ攻撃から高度なマルチターン攻撃まで、インジェクションの試みを特定・無効化します。アダプティブモデルが新たな攻撃パターンを学習し、ゼロデイインジェクション技術からエージェントを保護します。"
+        "ASGUARD detects and neutralizes injection attempts in real-time — from simple exploits to sophisticated multi-turn attacks. Your agents stay protected against both known and emerging threats, with no disruption to normal operations.",
+        "ASGUARDはインジェクションの試みをリアルタイムで検出・無効化 — シンプルな攻撃から高度なマルチターン攻撃まで。既知・新規の脅威からエージェントを保護し、通常の運用に影響を与えません。"
       ),
       features: [
-        t(locale, "Multi-layer semantic analysis", "多層セマンティック分析"),
-        t(locale, "Zero-day pattern detection", "ゼロデイパターン検出"),
-        t(locale, "Sub-50ms processing latency", "50ms以下の処理レイテンシ"),
+        t(locale, "Real-time threat detection", "リアルタイム脅威検出"),
+        t(locale, "Protection against novel attacks", "新たな攻撃への保護"),
+        t(locale, "Sub-50ms response time", "50ms以下の応答時間"),
       ],
     },
     {
@@ -31,28 +31,28 @@ export default function Capabilities() {
       headline: t(locale, "Know when your agents deviate from expected behavior", "エージェントが想定外の行動を取った瞬間を把握"),
       description: t(
         locale,
-        "Continuous behavioral analysis establishes baselines for each agent's normal operation. When an agent starts acting outside its expected parameters — accessing unusual data, generating anomalous outputs, or making unexpected API calls — ASGUARD flags and contains the deviation instantly.",
-        "継続的な行動分析により、各エージェントの正常な動作のベースラインを確立します。エージェントが想定外のパラメータで動作し始めた場合 — 異常なデータアクセス、異常な出力生成、予期しないAPI呼び出し — ASGUARDは即座に逸脱をフラグし、封じ込めます。"
+        "ASGUARD continuously monitors your agents and instantly flags unusual activity — whether it's unexpected data access, anomalous outputs, or unauthorized actions. Deviations are contained automatically before they can cause damage.",
+        "ASGUARDはエージェントを継続的に監視し、異常な活動を即座に検出 — 予期しないデータアクセス、異常な出力、不正な操作のいずれも。逸脱は被害が発生する前に自動的に封じ込められます。"
       ),
       features: [
-        t(locale, "Behavioral baseline profiling", "行動ベースラインプロファイリング"),
-        t(locale, "Anomaly scoring engine", "異常スコアリングエンジン"),
+        t(locale, "Continuous agent monitoring", "継続的エージェント監視"),
+        t(locale, "Instant anomaly alerts", "即時異常アラート"),
         t(locale, "Automated containment", "自動封じ込め"),
       ],
     },
     {
       id: "filtering",
       label: t(locale, "Adversarial Input Filtering", "敵対的入力フィルタリング"),
-      headline: t(locale, "Advanced filtering that goes beyond keyword matching", "キーワードマッチングを超える高度なフィルタリング"),
+      headline: t(locale, "Block malicious inputs that traditional filters miss", "従来のフィルタが見逃す悪意のある入力をブロック"),
       description: t(
         locale,
-        "Traditional filters miss semantically crafted attacks. ASGUARD uses deep semantic analysis to understand the intent behind inputs, catching adversarial content that evades regex patterns, keyword blocklists, and simple classifiers. Continuously updated threat intelligence keeps detection ahead of attackers.",
-        "従来のフィルタは意味的に巧みに作られた攻撃を見逃します。ASGUARDは深いセマンティック分析を使用して入力の意図を理解し、正規表現パターン、キーワードブロックリスト、単純な分類器を回避する敵対的コンテンツを検出します。"
+        "ASGUARD catches adversarial content that evades traditional security tools. Continuously updated protection ensures your agents are defended against the latest attack techniques — not just yesterday's threats.",
+        "ASGUARDは従来のセキュリティツールを回避する敵対的コンテンツを検出します。継続的に更新される保護により、昨日の脅威だけでなく最新の攻撃技術からエージェントを守ります。"
       ),
       features: [
-        t(locale, "Semantic intent analysis", "セマンティック意図分析"),
-        t(locale, "Evasion-resistant detection", "回避耐性検出"),
-        t(locale, "Continuous threat updates", "継続的な脅威アップデート"),
+        t(locale, "Advanced threat detection", "高度な脅威検出"),
+        t(locale, "Evasion-resistant protection", "回避耐性のある保護"),
+        t(locale, "Continuously updated defenses", "継続的に更新される防御"),
       ],
     },
     {
@@ -61,12 +61,12 @@ export default function Capabilities() {
       headline: t(locale, "Define rules. Enforce them automatically.", "ルールを定義。自動で適用。"),
       description: t(
         locale,
-        "Set granular security policies for each agent deployment — data access boundaries, output constraints, allowed actions, and interaction limits. ASGUARD enforces these policies consistently and generates compliance-ready audit logs for every enforcement action.",
-        "各エージェントデプロイメントにきめ細かいセキュリティポリシーを設定 — データアクセス境界、出力制約、許可されたアクション、インタラクション制限。ASGUARDはこれらのポリシーを一貫して適用し、すべての適用アクションのコンプライアンス対応監査ログを生成します。"
+        "Set security policies for each agent — what data it can access, what actions it can take, and how it should respond. ASGUARD enforces your rules consistently and generates compliance-ready audit logs automatically.",
+        "各エージェントにセキュリティポリシーを設定 — アクセス可能なデータ、実行可能なアクション、応答方法を定義。ASGUARDがルールを一貫して適用し、コンプライアンス対応の監査ログを自動生成します。"
       ),
       features: [
-        t(locale, "Granular rule engine", "きめ細かいルールエンジン"),
-        t(locale, "Per-agent policy profiles", "エージェント別ポリシープロファイル"),
+        t(locale, "Flexible policy configuration", "柔軟なポリシー設定"),
+        t(locale, "Per-agent security profiles", "エージェント別セキュリティプロファイル"),
         t(locale, "Compliance audit trails", "コンプライアンス監査証跡"),
       ],
     },
@@ -76,13 +76,13 @@ export default function Capabilities() {
       headline: t(locale, "Always ahead of evolving attack techniques", "進化する攻撃技術の常に先を行く"),
       description: t(
         locale,
-        "Our threat intelligence feed is continuously updated with the latest prompt injection techniques, jailbreak methods, and adversarial patterns. ASGUARD doesn't just react — it anticipates. New attack vectors are analyzed, classified, and integrated into detection models before they're widely exploited.",
-        "脅威インテリジェンスフィードは、最新のプロンプトインジェクション技術、ジェイルブレイク手法、敵対的パターンで継続的に更新されます。ASGUARDは反応するだけでなく、予測します。新しい攻撃ベクトルは、広く悪用される前に分析、分類され、検出モデルに統合されます。"
+        "ASGUARD doesn't just react to threats — it anticipates them. Our protection is continuously updated to defend against the latest attack techniques before they're widely exploited, keeping your agents one step ahead of attackers.",
+        "ASGUARDは脅威に対応するだけでなく、予測します。最新の攻撃技術が広く悪用される前に防御を継続的に更新し、エージェントを攻撃者の一歩先に保ちます。"
       ),
       features: [
-        t(locale, "Continuous intelligence feed", "継続的なインテリジェンスフィード"),
-        t(locale, "Attack pattern classification", "攻撃パターン分類"),
-        t(locale, "Proactive model updates", "プロアクティブなモデル更新"),
+        t(locale, "Proactive threat protection", "プロアクティブな脅威保護"),
+        t(locale, "Continuously updated defenses", "継続的に更新される防御"),
+        t(locale, "Emerging threat coverage", "新興脅威への対応"),
       ],
     },
   ];
@@ -117,10 +117,10 @@ export default function Capabilities() {
         <GlowingEffect spread={40} glow disabled={false} proximity={64} inactiveZone={0.01} borderWidth={2} />
         <div className="w-full max-w-md space-y-3">
           {[
-            { label: "Response Pattern", value: 94, color: "bg-green-500" },
-            { label: "Data Access Scope", value: 88, color: "bg-green-500" },
-            { label: "API Call Frequency", value: 45, color: "bg-red-500" },
-            { label: "Output Consistency", value: 91, color: "bg-green-500" },
+            { label: "Agent Health", value: 94, color: "bg-green-500" },
+            { label: "Security Status", value: 88, color: "bg-green-500" },
+            { label: "Anomaly Alert", value: 45, color: "bg-red-500" },
+            { label: "Compliance Score", value: 91, color: "bg-green-500" },
           ].map((m) => (
             <div key={m.label}>
               <div className="mb-1 flex justify-between">
@@ -133,7 +133,7 @@ export default function Capabilities() {
             </div>
           ))}
           <div className="mt-4 rounded-lg border border-red-500/20 bg-red-500/5 p-3">
-            <p className="text-xs font-semibold text-red-400">Alert: API Call Frequency anomaly — auto-containment triggered</p>
+            <p className="text-xs font-semibold text-red-400">Alert: Unusual activity detected — auto-containment triggered</p>
           </div>
         </div>
       </div>
@@ -142,17 +142,17 @@ export default function Capabilities() {
       <div className="relative flex h-full items-center justify-center rounded-2xl border border-border bg-surface-light p-8">
         <GlowingEffect spread={40} glow disabled={false} proximity={64} inactiveZone={0.01} borderWidth={2} />
         <div className="w-full max-w-md space-y-3">
-          <p className="mb-4 text-xs font-semibold uppercase tracking-wider text-gray-500">Filter Layers</p>
+          <p className="mb-4 text-xs font-semibold uppercase tracking-wider text-gray-500">Defense Status</p>
           {[
-            { name: "Lexical Pattern Match", status: "Pass" },
-            { name: "Structural Analysis", status: "Pass" },
-            { name: "Semantic Intent Detection", status: "Blocked" },
-            { name: "Context Window Analysis", status: "Blocked" },
+            { name: "Threat scanning", status: "Active" },
+            { name: "Content validation", status: "Active" },
+            { name: "Adversarial input #1", status: "Blocked" },
+            { name: "Adversarial input #2", status: "Blocked" },
           ].map((layer, i) => (
             <div key={layer.name} className="flex items-center gap-3 rounded-lg border border-border bg-black/50 px-4 py-3">
               <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-gray-800 text-[10px] font-bold text-gray-400">{i + 1}</span>
               <span className="flex-1 text-xs text-gray-300">{layer.name}</span>
-              <span className={`text-[11px] font-semibold ${layer.status === "Blocked" ? "text-red-400" : "text-gray-500"}`}>{layer.status}</span>
+              <span className={`text-[11px] font-semibold ${layer.status === "Blocked" ? "text-red-400" : "text-green-400"}`}>{layer.status}</span>
             </div>
           ))}
         </div>
@@ -161,20 +161,20 @@ export default function Capabilities() {
     policy: (
       <div className="relative flex h-full items-center justify-center rounded-2xl border border-border bg-surface-light p-8">
         <GlowingEffect spread={40} glow disabled={false} proximity={64} inactiveZone={0.01} borderWidth={2} />
-        <div className="w-full max-w-md">
-          <div className="rounded-lg border border-border bg-black/50 p-4 font-mono text-xs leading-6">
-            <p className="text-gray-500"># agent-policy.yaml</p>
-            <p className="text-accent">agent:</p>
-            <p className="text-gray-300">  name: customer-support-v3</p>
-            <p className="text-gray-300">  model: gpt-4o</p>
-            <p className="text-accent">rules:</p>
-            <p className="text-gray-300">  - no_pii_in_output: true</p>
-            <p className="text-gray-300">  - max_tokens_per_turn: 500</p>
-            <p className="text-gray-300">  - blocked_topics: [&quot;competitors&quot;]</p>
-            <p className="text-accent">enforcement:</p>
-            <p className="text-gray-300">  mode: strict</p>
-            <p className="text-gray-300">  on_violation: block_and_alert</p>
-          </div>
+        <div className="w-full max-w-md space-y-3">
+          <p className="mb-4 text-xs font-semibold uppercase tracking-wider text-gray-500">Active Policies</p>
+          {[
+            { rule: "Block sensitive data in outputs", status: "Enforced" },
+            { rule: "Restrict unauthorized actions", status: "Enforced" },
+            { rule: "Limit data access scope", status: "Enforced" },
+            { rule: "Alert on policy violations", status: "Active" },
+          ].map((item) => (
+            <div key={item.rule} className="flex items-center gap-3 rounded-lg border border-border bg-black/50 px-4 py-3">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" strokeWidth="2" className="shrink-0"><path d="M5 12l5 5L20 7" /></svg>
+              <span className="flex-1 text-xs text-gray-300">{item.rule}</span>
+              <span className="text-[11px] font-semibold text-green-400">{item.status}</span>
+            </div>
+          ))}
         </div>
       </div>
     ),
@@ -182,12 +182,12 @@ export default function Capabilities() {
       <div className="relative flex h-full items-center justify-center rounded-2xl border border-border bg-surface-light p-8">
         <GlowingEffect spread={40} glow disabled={false} proximity={64} inactiveZone={0.01} borderWidth={2} />
         <div className="w-full max-w-md space-y-3">
-          <p className="mb-4 text-xs font-semibold uppercase tracking-wider text-gray-500">Latest Threat Feed</p>
+          <p className="mb-4 text-xs font-semibold uppercase tracking-wider text-gray-500">Protection Updates</p>
           {[
-            { time: "2 min ago", type: "New", desc: "Multi-turn injection via code blocks" },
-            { time: "1 hr ago", type: "Updated", desc: "Role-play jailbreak variant #847" },
-            { time: "3 hr ago", type: "New", desc: "Token smuggling via Unicode homoglyphs" },
-            { time: "6 hr ago", type: "Patched", desc: "Base64 encoded instruction injection" },
+            { time: "2 min ago", type: "New", desc: "New threat variant detected and blocked" },
+            { time: "1 hr ago", type: "Updated", desc: "Defenses updated against emerging attack" },
+            { time: "3 hr ago", type: "New", desc: "New evasion technique covered" },
+            { time: "6 hr ago", type: "Patched", desc: "Protection expanded for latest exploit" },
           ].map((item) => (
             <div key={item.desc} className="flex items-start gap-3 rounded-lg border border-border bg-black/50 px-4 py-3">
               <span className={`mt-0.5 rounded px-1.5 py-0.5 text-[10px] font-bold uppercase ${
@@ -210,7 +210,7 @@ export default function Capabilities() {
       <div className="relative mx-auto max-w-[1400px] px-12 lg:px-24">
         <FadeIn>
           <h2 className="mb-12 text-center text-3xl font-bold tracking-tight md:text-4xl lg:text-[2.75rem]">
-            {t(locale, "Layered defense across the AI agent lifecycle", "AIエージェントライフサイクル全体にわたる多層防御")}
+            {t(locale, "Complete defense for your AI agents", "AIエージェントの完全な防御")}
           </h2>
         </FadeIn>
 

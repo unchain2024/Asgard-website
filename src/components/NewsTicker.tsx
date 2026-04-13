@@ -62,28 +62,43 @@ export default function NewsTicker() {
   const { locale } = useLocale();
 
   return (
-    <div className="relative w-full overflow-hidden bg-red-950/15">
-      {/* Title — centered above ticker */}
-      <div className="flex justify-center py-2">
-        <span className="text-[15px] font-bold uppercase tracking-[0.25em] text-red-500/60">
-          {t(locale, "Threat Wire", "脅威ニュース")}
-        </span>
+    <div className="relative w-full overflow-hidden">
+      {/* Top banner */}
+      <div className="flex justify-center py-3 bg-accent/5 border-b border-accent/10">
+        <p className="text-[14px] text-gray-300">
+          <span className="font-semibold text-white">
+            {t(locale, "Blocklists can't stop what they've never seen.", "ブロックリストは未知の攻撃を止められない。")}
+          </span>
+          {" "}
+          <a href="/solutions" className="text-accent hover:text-accent-light transition-colors font-medium">
+            {t(locale, "Learn why →", "理由を知る →")}
+          </a>
+        </p>
       </div>
 
-      {/* Left fade */}
-      <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-16 bg-gradient-to-r from-black to-transparent" />
-      {/* Right fade */}
-      <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-16 bg-gradient-to-l from-black to-transparent" />
+      {/* Threat wire ticker */}
+      <div className="bg-red-950/15">
+        <div className="flex justify-center py-2">
+          <span className="text-[15px] font-bold uppercase tracking-[0.25em] text-red-500/60">
+            {t(locale, "Threat Wire", "脅威ニュース")}
+          </span>
+        </div>
 
-      {/* Scrolling track */}
-      <div className="flex animate-ticker pb-3">
-        {[0, 1].map((copy) => (
-          <div key={copy} className="flex shrink-0" aria-hidden={copy === 1}>
-            {incidents.map((item, i) => (
-              <TickerItem key={`${copy}-${i}`} item={item} locale={locale} />
-            ))}
-          </div>
-        ))}
+        {/* Left fade */}
+        <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-16 bg-gradient-to-r from-black to-transparent" />
+        {/* Right fade */}
+        <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-16 bg-gradient-to-l from-black to-transparent" />
+
+        {/* Scrolling track */}
+        <div className="flex animate-ticker pb-3">
+          {[0, 1].map((copy) => (
+            <div key={copy} className="flex shrink-0" aria-hidden={copy === 1}>
+              {incidents.map((item, i) => (
+                <TickerItem key={`${copy}-${i}`} item={item} locale={locale} />
+              ))}
+            </div>
+          ))}
+        </div>
       </div>
     </div>
   );

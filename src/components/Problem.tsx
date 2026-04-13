@@ -489,8 +489,8 @@ export default function Problem() {
                     <p className="text-[12px] text-green-500/60">
                       {t(
                         locale,
-                        "Our defense layer detects and neutralizes the attack before it ever reaches your agent. < 12ms response time.",
-                        "防御レイヤーがエージェントに到達する前に攻撃を検出し無力化します。応答時間12ms未満。"
+                        "ASGUARD detects and blocks the attack before it ever reaches your agent — automatically.",
+                        "ASGUARDがエージェントに到達する前に攻撃を自動的に検出しブロックします。"
                       )}
                     </p>
                   </div>

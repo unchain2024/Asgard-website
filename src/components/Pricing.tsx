@@ -8,18 +8,18 @@ export default function Pricing() {
   const { locale } = useLocale();
 
   const protectFeatures = [
-    t(locale, "Real-time injection defense", "リアルタイムインジェクション防御"),
-    t(locale, "Adversarial input filtering", "敵対的入力フィルタリング"),
-    t(locale, "Monitoring dashboard", "監視ダッシュボード"),
-    t(locale, "Behavior anomaly detection", "行動異常検出"),
+    t(locale, "Real-time threat protection", "リアルタイム脅威保護"),
+    t(locale, "Data leak prevention", "データ漏洩防止"),
+    t(locale, "Security monitoring dashboard", "セキュリティ監視ダッシュボード"),
     t(locale, "Automated incident response", "自動インシデント対応"),
+    t(locale, "Compliance audit trails", "コンプライアンス監査証跡"),
     t(locale, "API & SDK access", "API & SDKアクセス"),
   ];
 
   const partnerBenefits = [
-    t(locale, "Free AI agent security audit", "無料AIエージェントセキュリティ監査"),
+    t(locale, "Free AI agent security assessment", "無料AIエージェントセキュリティ評価"),
     t(locale, "Detailed vulnerability report", "詳細な脆弱性レポート"),
-    t(locale, "ASGUARD pilot deployment", "ASGUARDパイロットデプロイメント"),
+    t(locale, "ASGUARD pilot deployment", "ASGUARDパイロット導入"),
   ];
 
   return (
@@ -56,8 +56,8 @@ export default function Pricing() {
               <p className="mb-8 text-[14px] leading-relaxed text-gray-400">
                 {t(
                   locale,
-                  "We're looking for strategic partners who want to stress-test their AI agents before attackers do. We run enterprise-level adversarial attacks against your agents, find every vulnerability, and deliver a full report — at no cost.",
-                  "攻撃者より先にAIエージェントのストレステストを行いたい戦略的パートナーを探しています。エンタープライズレベルの敵対的攻撃を実行し、すべての脆弱性を発見し、完全なレポートを無料で提供します。"
+                  "We're looking for strategic partners who want to find and fix vulnerabilities in their AI agents before attackers do. We test your agents, identify every weakness, and deliver a full security report — at no cost.",
+                  "攻撃者より先にAIエージェントの脆弱性を発見・修正したい戦略的パートナーを探しています。エージェントをテストし、すべての弱点を特定し、完全なセキュリティレポートを無料で提供します。"
                 )}
               </p>
 
@@ -94,8 +94,8 @@ export default function Pricing() {
               <p className="mb-6 text-[14px] leading-relaxed text-gray-400">
                 {t(
                   locale,
-                  "Continuous real-time protection for your AI agents. ASGUARD sits between your agents and external inputs — filtering adversarial content, detecting anomalous behavior, and enforcing security policies in under 50ms.",
-                  "AIエージェントの継続的なリアルタイム保護。ASGUARDはエージェントと外部入力の間に位置し、敵対的コンテンツのフィルタリング、異常行動の検出、セキュリティポリシーの適用を50ms以下で実行します。"
+                  "Continuous real-time protection for your AI agents. ASGUARD stops threats, prevents data leaks, and enforces your security policies — all with sub-50ms response times.",
+                  "AIエージェントの継続的なリアルタイム保護。ASGUARDが脅威を阻止し、データ漏洩を防ぎ、セキュリティポリシーを適用 — すべて50ms以下の応答時間で実行します。"
                 )}
               </p>
               <ul className="mb-8 space-y-2.5">
